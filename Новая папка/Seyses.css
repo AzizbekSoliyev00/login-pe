@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: black;
+}
+/* Saytimizni bosh qismi */
+
+.bosh{
+    padding: 100px 0;
+    width: 1000px;
+    height: 700px;
+    display: flex;
+    position: relative;
+    background-color: rgb(197, 208, 209);
+}
+
+.WWW{
+    width: 250px;
+    margin: 20px;
+    height: 350px;
+    text-align: center;
+    line-height: 25px;
+    border-radius: 20px;
+    position: relative;
+    background-color: white;
+}
+.WWW:hover{
+    border: 5px solid white;
+}
+.EEE{
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 68, 0);
+}
+img{
+    width: 90px;
+    
+}
+button{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: rgb(255, 68, 0);
+}
+.RRR{
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+    position: absolute;
+    background-color: cadetblue;
+    
+}
